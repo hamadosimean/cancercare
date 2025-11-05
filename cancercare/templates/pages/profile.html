@@ -1,0 +1,26 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pofile</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}" />
+  </head>
+  <body>
+    <h1>Profile</h1>
+
+    <section>
+      {% for profile in profiles %}
+      <div>
+        {% if profile.nom %}
+        <p>Nom: {{ profile.nom }}</p>
+        {% endif %}
+        <p>Prenom: {{ profile.prenom }}</p>
+        <p>Age: {{ profile.age }}</p>
+      </div>
+      <hr />
+      {% endfor %}
+    </section>
+  </body>
+</html>

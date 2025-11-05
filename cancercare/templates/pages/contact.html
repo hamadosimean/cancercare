@@ -1,0 +1,17 @@
+{% extends 'base.html' %} {% load static %}
+
+<div>{% block titre %}contact{% endblock titre %}</div>
+<div>
+  {% block contenu %}
+  <div class="contenu">
+    <h1>Nos contacts</h1>
+    <img
+      src="{% static 'images/logo_cancer_care.png' %}"
+      alt="contact image"
+      height="80"
+      width="100"
+    />
+  </div>
+
+  {% endblock contenu %}
+</div>
